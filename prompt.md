@@ -1,0 +1,6 @@
+Prepare short, easy-to-understand study notes on the topic "Time Management" tailored for a first-year college student. Include 4 key points summarizing the most important strategies, followed by 3 multiple-choice or short quiz questions along with their correct answers to test understanding.
+Create a 5-slide presentation outline on "Problem Solving" tailored for school students. Each slide must include a clear title and exactly 3 concise key points.
+Create a promotional poster design for a "Project Expo" event using a purple and silver color theme. Include clear placeholder sections for the event's date, time, and venue, with a modern, tech-inspired layout.
+Write a C program that takes the principal amount, rate of interest, and time period as input from the user, calculates the simple interest, and displays the result. Include clear explanatory comments on every line of the code.
+Write a formal application addressed to the Principal requesting a bonafide certificate for official/academic purposes. Keep the tone polite, clear, and concise, strictly under 80 words.
+Calculate the total, average, and lowest runs scored from the following match data: Match 5 (46 runs), Match 6 (88 runs), Match 3 (31 runs), and Match 2 (17 runs). Present the final results clearly in a structured table.
